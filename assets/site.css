@@ -1,0 +1,34 @@
+.post-body img,
+.post-feature {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px auto;
+}
+
+.post-feature {
+    margin-top: 0;
+}
+
+.post-body figcaption {
+    text-align: center;
+    color: #899aa6;
+    font-size: 14px;
+    margin-top: -8px;
+    margin-bottom: 16px;
+}
+
+.post-card-image {
+    display: block;
+    max-width: 100%;
+    height: 240px;
+    width: auto;
+    object-fit: contain;
+    margin: 8px auto 0;
+}
+
+.follow-x {
+    margin: 28px auto 0;
+    text-align: center;
+    font-size: 14px;
+}
